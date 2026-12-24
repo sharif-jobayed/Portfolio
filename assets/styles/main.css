@@ -792,6 +792,10 @@ p {
 	gap: 20px;
 }
 
+#experience .services_grid {
+	grid-template-columns: repeat(2, 1fr);
+}
+
 .services_grid .reveal:nth-child(2) { transition-delay: 0.08s; }
 .services_grid .reveal:nth-child(3) { transition-delay: 0.16s; }
 .services_grid .reveal:nth-child(4) { transition-delay: 0.24s; }
