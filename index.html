@@ -89,6 +89,7 @@
 			<nav class="site_nav" id="site_nav">
 				<a href="#about">About</a>
 				<a href="#experience">Experience</a>
+				<a href="#projects">Projects</a>
 				<a href="#skills">Skills</a>
 				<a href="#services">Services</a>
 				<a href="#contact">Contact</a>
@@ -280,8 +281,71 @@
 			</div>
 		</section>
 
+		<!-- Projects -->
+		<section class="section" id="projects">
+			<div class="wrap">
+				<h2 class="section_title">Projects</h2>
+
+				<div class="project_card reveal">
+					<div class="project_header">
+						<div>
+							<p class="project_eyebrow">Featured project</p>
+							<h3 class="project_title">
+								<a href="https://github.com/sharif-jobayed/PlaywrightSQAFramework" target="_blank"
+									rel="noopener noreferrer">PlaywrightSQAFramework</a>
+							</h3>
+							<p class="project_summary">
+								End-to-end UI and REST API test automation framework in TypeScript for SauceDemo,
+								built from a manual test plan with traceable cases, strict Page Object Model design,
+								and CI execution across browser and API suites.
+							</p>
+						</div>
+						<a href="https://github.com/sharif-jobayed/PlaywrightSQAFramework/actions/workflows/ci.yml"
+							target="_blank" rel="noopener noreferrer" class="project_badge" aria-label="GitHub Actions test status">
+							<img src="https://github.com/sharif-jobayed/PlaywrightSQAFramework/actions/workflows/ci.yml/badge.svg?branch=sj-main"
+								alt="Tests workflow status" loading="lazy">
+						</a>
+					</div>
+
+					<div class="project_meta">
+						<span><i class="fa-solid fa-list-check" aria-hidden="true"></i> 29 manual cases / 27 automated</span>
+						<span><i class="fa-solid fa-layer-group" aria-hidden="true"></i> UI + API suites</span>
+						<span><i class="fa-solid fa-desktop" aria-hidden="true"></i> Chromium + Firefox</span>
+						<span><i class="fa-solid fa-gears" aria-hidden="true"></i> GitHub Actions CI</span>
+					</div>
+
+					<ul class="project_points">
+						<li>Strict POM: specs contain no locators, raw <code>page</code> calls, or assertions.</li>
+						<li>Playwright practices: <code>storageState</code> auth setup, boxed <code>test.step</code>, custom matcher, and attached API payloads.</li>
+						<li>Coverage includes auth, catalog, cart, checkout, navigation, and REST API negative/schema checks.</li>
+						<li>Manual QA artifacts included: test plan, suites, cases, traceability, and healer log.</li>
+					</ul>
+
+					<ul class="tag_list project_tags" aria-label="Project technologies">
+						<li><span class="project_tag"><i class="fa-solid fa-masks-theater tag_icon" aria-hidden="true"></i>Playwright</span></li>
+						<li><span class="project_tag"><i class="fa-solid fa-code tag_icon" aria-hidden="true"></i>TypeScript</span></li>
+						<li><span class="project_tag"><i class="fa-solid fa-diagram-project tag_icon" aria-hidden="true"></i>Page Object Model</span></li>
+						<li><span class="project_tag"><i class="fa-solid fa-plug tag_icon" aria-hidden="true"></i>API Testing</span></li>
+						<li><span class="project_tag"><i class="fa-brands fa-github tag_icon" aria-hidden="true"></i>GitHub Actions</span></li>
+						<li><span class="project_tag"><i class="fa-solid fa-chart-column tag_icon" aria-hidden="true"></i>Allure Reporting</span></li>
+					</ul>
+
+					<div class="project_actions">
+						<a href="https://github.com/sharif-jobayed/PlaywrightSQAFramework" target="_blank"
+							rel="noopener noreferrer" class="btn btn_primary">
+							<i class="fa-brands fa-github" aria-hidden="true"></i> View repository
+						</a>
+						<a href="https://github.com/sharif-jobayed/PlaywrightSQAFramework/blob/sj-main/README.md"
+							target="_blank" rel="noopener noreferrer" class="btn btn_ghost">
+							<i class="fa-solid fa-file-lines" aria-hidden="true"></i> Read README
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
 		<!-- Skills -->
-		<section class="section" id="skills">
+		<section class="section section_alt" id="skills">
 			<div class="wrap">
 				<h2 class="section_title">Skills &amp; certifications</h2>
 
@@ -388,7 +452,7 @@
 		</section>
 
 		<!-- Services -->
-		<section class="section section_alt" id="services">
+		<section class="section" id="services">
 			<div class="wrap">
 				<h2 class="section_title">What I can do for you</h2>
 

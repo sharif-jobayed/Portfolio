@@ -637,6 +637,154 @@ p {
 	color: var(--accent_text);
 }
 
+
+/* Projects */
+.project_card {
+	background: var(--card_bg);
+	border: 1px solid var(--border);
+	border-radius: 16px;
+	padding: 28px;
+	box-shadow: var(--shadow_sm);
+	transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.project_card:hover {
+	transform: translateY(-6px);
+	box-shadow: var(--shadow_lg);
+	border-color: var(--teal_200);
+}
+
+.project_header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 20px;
+	margin-bottom: 18px;
+}
+
+.project_eyebrow {
+	color: var(--accent);
+	font-weight: 600;
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	margin-bottom: 8px;
+}
+
+.project_title {
+	font-size: 1.45rem;
+	margin-bottom: 10px;
+}
+
+.project_title a {
+	color: var(--text);
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+
+.project_title a:hover {
+	color: var(--accent);
+}
+
+.project_summary {
+	color: var(--text_muted);
+	max-width: 72ch;
+	margin: 0;
+}
+
+.project_badge {
+	flex-shrink: 0;
+	line-height: 0;
+	border-radius: 6px;
+}
+
+.project_badge img {
+	display: block;
+	height: 22px;
+	width: auto;
+}
+
+.project_meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 18px;
+	margin-bottom: 18px;
+	padding: 14px 0;
+	border-top: 1px solid var(--border);
+	border-bottom: 1px solid var(--border);
+	color: var(--text_muted);
+	font-size: 0.9rem;
+	font-weight: 500;
+}
+
+.project_meta span {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.project_meta i {
+	color: var(--accent);
+	font-size: 0.85rem;
+}
+
+.project_points {
+	list-style: none;
+	margin: 0 0 20px;
+	padding: 0;
+	display: grid;
+	gap: 8px;
+	color: var(--text_muted);
+}
+
+.project_points li {
+	position: relative;
+	padding-left: 16px;
+	line-height: 1.55;
+}
+
+.project_points li::before {
+	content: '';
+	position: absolute;
+	top: 0.65em;
+	left: 0;
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: var(--accent);
+}
+
+.project_points code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 0.88em;
+	padding: 1px 6px;
+	border-radius: 6px;
+	background: color-mix(in srgb, var(--accent) 10%, transparent);
+	color: var(--text);
+}
+
+.project_tags {
+	margin-bottom: 22px;
+}
+
+.project_tag {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	background: var(--bg_alt);
+	border: 1px solid var(--border);
+	border-radius: 999px;
+	padding: 6px 14px 6px 12px;
+	font-size: 0.85rem;
+	font-weight: 500;
+	color: var(--text_muted);
+}
+
+.project_actions {
+	display: flex;
+	gap: 14px;
+	flex-wrap: wrap;
+}
 /* Services */
 .services_grid {
 	display: grid;
@@ -908,6 +1056,11 @@ p {
 }
 
 @media (max-width: 800px) {
+	.project_header {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
 	.hero_inner {
 		grid-template-columns: 1fr;
 		gap: 32px;
